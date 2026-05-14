@@ -1,0 +1,92 @@
+[
+  {
+    "HotelId": 1,
+    "HotelName": "Marriott Marquis",
+    "Description": "Upscale hotel located in Times Square, New York, offering modern rooms with skyline views, multiple dining options, a large fitness center, and direct access to Broadway theaters. Ideal for tourists and business travelers seeking central location and convenience.",
+    "City": "New York"
+  },
+  {
+    "HotelId": 2,
+    "HotelName": "The Ritz London",
+    "Description": "Historic 5-star hotel in the heart of London, known for its classic British elegance, afternoon tea service, luxurious suites, and fine dining restaurant. Located near Piccadilly and Green Park, ideal for luxury travelers.",
+    "City": "London"
+  },
+  {
+    "HotelId": 3,
+    "HotelName": "Burj Al Arab",
+    "Description": "Iconic ultra-luxury hotel in Dubai featuring a sail-shaped design, private butler service, opulent duplex suites, fine dining restaurants, and a private beach. Known as one of the most luxurious hotels in the world.",
+    "City": "Dubai"
+  },
+  {
+    "HotelId": 4,
+    "HotelName": "Four Seasons Hotel George V",
+    "Description": "Elegant luxury hotel in Paris near the Champs-Élysées, offering Michelin-starred restaurants, spa facilities, beautifully designed rooms, and exceptional service. Perfect for high-end travelers and honeymoon stays.",
+    "City": "Paris"
+  },
+  {
+    "HotelId": 5,
+    "HotelName": "The Plaza",
+    "Description": "Historic landmark hotel located at Fifth Avenue and Central Park South in New York, featuring luxurious rooms, high-end shopping, fine dining, and classic architecture. Popular among tourists and luxury seekers.",
+    "City": "New York"
+  },
+  {
+    "HotelId": 6,
+    "HotelName": "Mandarin Oriental Tokyo",
+    "Description": "Luxury hotel in Tokyo offering panoramic city views, award-winning restaurants, a full-service spa, and spacious modern rooms. Located in the Nihonbashi district, ideal for business and premium travelers.",
+    "City": "Tokyo"
+  },
+  {
+    "HotelId": 7,
+    "HotelName": "Atlantis The Palm",
+    "Description": "Resort hotel located on Palm Jumeirah in Dubai, featuring a large water park, aquarium, private beach, family-friendly activities, and luxury accommodations. Ideal for families and leisure travelers.",
+    "City": "Dubai"
+  },
+  {
+    "HotelId": 8,
+    "HotelName": "Hotel Adlon Kempinski",
+    "Description": "Prestigious luxury hotel in Berlin located near the Brandenburg Gate, offering elegant rooms, fine dining, spa services, and historic significance. Popular for diplomats and luxury visitors.",
+    "City": "Berlin"
+  },
+  {
+    "HotelId": 9,
+    "HotelName": "The Savoy",
+    "Description": "Famous riverside hotel in London overlooking the Thames, known for its Art Deco style, luxury suites, fine dining restaurants, and proximity to theaters in Covent Garden.",
+    "City": "London"
+  },
+  {
+    "HotelId": 10,
+    "HotelName": "Bellagio Hotel",
+    "Description": "Luxury resort on the Las Vegas Strip, known for its iconic dancing fountains, casino, fine dining, spa, and upscale rooms. Popular for entertainment and nightlife experiences.",
+    "City": "Las Vegas"
+  },
+  {
+    "HotelId": 11,
+    "HotelName": "Shangri-La Hotel Singapore",
+    "Description": "Luxury hotel surrounded by lush gardens in Singapore, offering spacious rooms, multiple restaurants, spa, and family-friendly facilities. Ideal for both business and leisure stays.",
+    "City": "Singapore"
+  },
+  {
+    "HotelId": 12,
+    "HotelName": "Park Hyatt Sydney",
+    "Description": "Waterfront luxury hotel offering views of the Sydney Opera House and Harbour Bridge, featuring modern rooms, spa, rooftop pool, and fine dining. Ideal for premium travelers and romantic stays.",
+    "City": "Sydney"
+  },
+  {
+    "HotelId": 13,
+    "HotelName": "The Peninsula Hong Kong",
+    "Description": "Luxury hotel blending colonial heritage with modern comfort, offering harbor views, fine dining, spa services, and high-end shopping. Known as the 'Grande Dame of the Far East'.",
+    "City": "Hong Kong"
+  },
+  {
+    "HotelId": 14,
+    "HotelName": "Fairmont Banff Springs",
+    "Description": "Castle-style luxury hotel located in Banff National Park, Canada, offering mountain views, golf course, spa, and outdoor activities like skiing and hiking. Ideal for nature lovers.",
+    "City": "Banff"
+  },
+  {
+    "HotelId": 15,
+    "HotelName": "InterContinental Cairo Semiramis",
+    "Description": "Luxury hotel located on the Nile Corniche in Cairo, offering river views, multiple restaurants, casino, pool, and conference facilities. Suitable for business travelers and tourists visiting central Cairo.",
+    "City": "Cairo"
+  }
+]
